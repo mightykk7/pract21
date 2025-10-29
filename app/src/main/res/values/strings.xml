@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Дневник валют</string>
+    <string name="welcome">Добро пожаловать!</string>
+    <string name="hint_username">Введите ваше имя</string>
+    <string name="button_login">Войти</string>
+    <string name="toast_empty_name">Введите имя</string>
+    <string name="title_add_currency">Добавить курс валюты</string>
+    <string name="select_currency">Выберите валюту:</string>
+    <string name="hint_rate">Курс к рублю</string>
+    <string name="button_save">Сохранить</string>
+    <string name="button_view_records">Просмотр записей</string>
+    <string name="toast_empty_fields">Заполните все поля</string>
+    <string name="toast_invalid_rate">Неверный формат курса</string>
+    <string name="toast_saved">Курс сохранён</string>
+    <string name="title_saved_rates">Сохранённые курсы</string>
+    <string name="no_records">Нет сохранённых записей</string>
+    <string name="button_back">Назад</string>
+    <string name="currency_usd">Доллар США (USD)</string>
+    <string name="currency_eur">Евро (EUR)</string>
+    <string name="currency_cny">Китайский юань (CNY)</string>
+</resources>
